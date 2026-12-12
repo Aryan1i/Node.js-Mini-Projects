@@ -30,11 +30,3 @@ A Quora-like posts application built using Node.js and Express.js.
 - CRUD operations
 - RESTful routing
 
-## Run the Project
-
-```bash
-npm install
-node index.js
-```
-
-Visit: http://localhost:8080/posts
