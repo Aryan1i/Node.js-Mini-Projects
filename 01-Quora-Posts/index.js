@@ -46,6 +46,10 @@ app.get("/posts/new", (req, res) => {
 app.post("/posts", (req, res) => {
     let { username, content } = req.body;
 
+    if (!username || !content) {
+        return res.status(400).send("Username and content cannot be empty");
+    }
+
     let id = crypto.randomUUID();
 
     posts.push({ id, username, content });
@@ -71,6 +75,10 @@ app.post("/posts/:id", (req, res) => {
     let { id } = req.params;
 
     let newContent = req.body.content;
+
+    if (!newContent) {
+        return res.status(400).send("Content cannot be empty");
+    }
 
     let post = posts.find((p) => p.id === id);
 
