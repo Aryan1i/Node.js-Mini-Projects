@@ -29,4 +29,3 @@ A Quora-like posts application built using Node.js and Express.js.
 - EJS templating
 - CRUD operations
 - RESTful routing
-
